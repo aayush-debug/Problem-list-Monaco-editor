@@ -9,7 +9,7 @@
 
 CSI Code is a coding practice platform developed for the Computer Society of India (CSI), MES Chapter. It provides students with a platform to practise programming problems, improve their problem-solving skills, and participate in coding contests.
 
-The platform allows students to browse programming questions based on difficulty and academic year, solve problems using an in-browser code editor, and write solutions in multiple programming languages.Also, it allows us (CSI-PCE) to generate and organize coding contests on this platform.&#x20;
+The platform allows students to browse programming questions based on difficulty and academic year, solve problems using an in-browser code editor, and write solutions in multiple programming languages. It also allows us (CSI-PCE) to generate and organize coding contests on this platform.
 
 ## My Individual Contribution
 
